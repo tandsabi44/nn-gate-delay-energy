@@ -1,0 +1,28 @@
+{
+  "experiment": "h128_8k",
+  "n_train": "all",
+  "hidden": [
+    128,
+    128
+  ],
+  "activation": "silu",
+  "edge_start_target": false,
+  "learning_rate": 0.001,
+  "ensemble": true,
+  "lbfgs_iters": 2000,
+  "batch_size": 128,
+  "max_epochs": 10000,
+  "patience": null,
+  "use_lr_scheduler": false,
+  "lr_patience": 300,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "split_seed": 42,
+  "subset_seed": 7,
+  "train_file": "ptm45v5_{gate}.csv",
+  "test_file": "ptm45v5_test_{gate}.csv",
+  "extra_train_file": "ptm45v5_extra_{gate}.csv"
+}

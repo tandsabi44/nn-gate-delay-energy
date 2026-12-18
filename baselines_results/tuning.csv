@@ -1,0 +1,9 @@
+gate,model,settings,fit_s,predict_s,predict_ms_per_point,val_mse
+inv,gboost,"tphl: lr 0.05, 15 leaves, 3000 trees; tplh: lr 0.05, 15 leaves, 2999 trees; energy_cycle: lr 0.05, 15 leaves, 2999 trees",227.9975562095642,0.38031554222106934,0.3896675637510956,
+inv,gp,tphl: length scales 20 36 20 18 13 1e+03 14 24; tplh: length scales 19 25 15 15 13 1e+03 14 23; energy_cycle: length scales 33 88 20 33 30 8e+02 25 73,183.92426419258118,0.4852261543273926,0.4971579450075744,0.00010966625271480125
+nand2,gboost,"tphl: lr 0.05, 15 leaves, 3000 trees; tplh: lr 0.05, 15 leaves, 2997 trees; energy_cycle: lr 0.05, 15 leaves, 2998 trees",212.63408207893372,0.3632493019104004,0.3718007184343914,
+nand2,gp,tphl: length scales 23 52 13 20 11 1e+03 20 24; tplh: length scales 23 26 18 16 14 1e+03 16 25; energy_cycle: length scales 37 89 25 36 30 4.7e+02 24 74,186.72010326385498,0.46668124198913574,0.4776675967135473,0.00017578839917000482
+nor2,gboost,"tphl: lr 0.05, 15 leaves, 2999 trees; tplh: lr 0.05, 15 leaves, 2999 trees; energy_cycle: lr 0.05, 15 leaves, 3000 trees",250.28150701522827,0.407468318939209,0.4183452966521653,
+nor2,gp,tphl: length scales 22 50 21 17 13 1e+03 16 27; tplh: length scales 22 27 17 15 13 1e+03 16 22; energy_cycle: length scales 32 69 26 32 27 2.5e+02 22 64,178.36580157279968,0.47915029525756836,0.4919407548845671,0.00016912899260649746
+xor2,gboost,"tphl: lr 0.05, 15 leaves, 2998 trees; tplh: lr 0.05, 15 leaves, 3000 trees; energy_cycle: lr 0.05, 15 leaves, 2997 trees",229.43433809280396,0.3800797462463379,0.3934572942508674,
+xor2,gp,tphl: length scales 37 60 27 24 27 1e+03 27 37; tplh: length scales 36 36 29 25 32 1e+03 26 38; energy_cycle: length scales 35 66 24 43 38 3.9e+02 24 1.3e+02,194.90686535835266,0.4773423671722412,0.4941432372383449,4.799730880627474e-05
